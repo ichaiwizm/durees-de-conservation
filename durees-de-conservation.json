@@ -1,0 +1,688 @@
+{
+  "titre": "Durées de conservation des documents d'entreprise, avec leurs textes",
+  "page": "https://decanta.fr/donnees/durees-de-conservation/",
+  "editeur": "Decanta (decanta.fr)",
+  "licence": "Licence Ouverte / Open Licence version 2.0",
+  "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+  "textes_relus_le": "2026-11-17",
+  "textes_relus_le_fr": "17/11/2026",
+  "mis_a_jour_le": "2026-11-17",
+  "avertissement": "Information générale, pas un avis juridique. Chaque durée renvoie à son texte sur Légifrance ; un cas particulier se tranche avec un expert-comptable ou un avocat.",
+  "lignes": [
+    {
+      "id": "livres",
+      "famille": "Comptabilité",
+      "document": "Livres et registres comptables",
+      "exemples": "livre journal, grand livre, livre d'inventaire",
+      "duree": "10 ans",
+      "duree_ans": 10,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "clôture de l'exercice",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L123-22 du code de commerce",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327",
+          "version": "en vigueur depuis le 04/01/2003"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "pieces",
+      "famille": "Comptabilité",
+      "document": "Pièces justificatives comptables",
+      "exemples": "factures, bons de commande, de livraison ou de réception",
+      "duree": "10 ans",
+      "duree_ans": 10,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "clôture de l'exercice",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L123-22 du code de commerce",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327",
+          "version": "en vigueur depuis le 04/01/2003"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "comptes",
+      "famille": "Comptabilité",
+      "document": "Comptes annuels",
+      "exemples": "bilan, compte de résultat, annexe",
+      "duree": "10 ans",
+      "duree_ans": 10,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "clôture de l'exercice",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L123-22 du code de commerce",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327",
+          "version": "en vigueur depuis le 04/01/2003"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "fiscal",
+      "famille": "Fiscal",
+      "document": "Documents fiscaux",
+      "exemples": "déclarations d'impôt sur les sociétés ou sur le revenu, TVA, CFE, liasses, justificatifs",
+      "duree": "10 ans si le délai expire après le 01/01/2027, sinon 6 ans",
+      "duree_ans": 10,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": 6,
+      "point_de_depart": "dernière opération mentionnée, ou date d'établissement du document",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L102 B du livre des procédures fiscales, version au 01/01/2027",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041471233/2027-01-01",
+          "version": "10 ans, rédaction issue de la loi n° 2026-534 du 25/06/2026, art. 36"
+        },
+        {
+          "article": "Art. L102 B du livre des procédures fiscales, version en vigueur",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041471233",
+          "version": "6 ans, en vigueur depuis le 01/01/2023"
+        }
+      ],
+      "fiche_service_public": null,
+      "note": "Aujourd'hui, le texte en vigueur dit 6 ans. La loi n° 2026-534 du 25/06/2026 (art. 36) passe ce délai à 10 ans pour les documents dont le délai de conservation expire après le 1er janvier 2027 : un document qui atteint ses 6 ans au plus tard le 01/01/2027 reste à 6 ans. Lecture à confirmer avec votre expert-comptable.",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "occulte",
+      "famille": "Fiscal",
+      "document": "Documents fiscaux en cas d'activité occulte",
+      "exemples": "activité non déclarée, travail dissimulé, activité illicite",
+      "duree": "10 ans",
+      "duree_ans": 10,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "dernière opération mentionnée, ou date d'établissement du document",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Service Public Entreprendre, fiche F10029 : « Les délais sont portés à 10 ans en cas d'activité occulte »",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "bulletin",
+      "famille": "Personnel et paie",
+      "document": "Double du bulletin de paie",
+      "exemples": "conservé par l'employeur",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date du bulletin",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L3243-4 du code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020625846",
+          "version": "en vigueur depuis le 14/05/2009"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "bulletin-electronique",
+      "famille": "Personnel et paie",
+      "document": "Bulletin de paie électronique, disponibilité pour le salarié",
+      "exemples": "garantie par l'employeur",
+      "duree": "50 ans, ou jusqu'à l'âge de mise à la retraite d'office plus 6 ans",
+      "duree_ans": null,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "émission du bulletin",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. D3243-8 du code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033627046",
+          "version": "en vigueur depuis le 01/01/2017"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "L'échéance dépend de l'âge du salarié : aucune date n'est calculée ici. L'âge renvoie au dernier alinéa de l'art. L1237-5 du code du travail.",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "travail",
+      "famille": "Personnel et paie",
+      "document": "Contrats de travail, salaires, primes, indemnités",
+      "exemples": "soldes de tout compte, régimes de retraite",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "fin du contrat ou date du versement",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. 2224 du code civil",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017112",
+          "version": "en vigueur depuis le 19/06/2008"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "registre",
+      "famille": "Personnel et paie",
+      "document": "Registre unique du personnel",
+      "exemples": "mentions relatives à chaque salarié",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "départ du salarié",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. R1221-26 du code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031392972",
+          "version": "en vigueur depuis le 29/10/2015"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "charges",
+      "famille": "Personnel et paie",
+      "document": "Charges sociales",
+      "exemples": "documents relatifs aux cotisations",
+      "duree": "3 ans",
+      "duree_ans": 3,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "fin de l'année civile au titre de laquelle les cotisations sont dues",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. L244-3 du code de la sécurité sociale",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033713008",
+          "version": "en vigueur depuis le 01/01/2017"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "Pour les travailleurs indépendants, le texte compte depuis le 30 juin de l'année suivante.",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "horaires",
+      "famille": "Personnel et paie",
+      "document": "Décompte des horaires et des astreintes",
+      "exemples": "heures des salariés, astreintes et leur compensation",
+      "duree": "1 an",
+      "duree_ans": 1,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date du décompte",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. D3171-16 du code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033515983",
+          "version": "en vigueur depuis le 01/01/2017"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "Période de référence si le temps de travail est aménagé sur plus d'un an.",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "forfait",
+      "famille": "Personnel et paie",
+      "document": "Décompte des jours de travail au forfait",
+      "exemples": "salariés en convention de forfait",
+      "duree": "3 ans",
+      "duree_ans": 3,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date du décompte",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. D3171-16 du code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033515983",
+          "version": "en vigueur depuis le 01/01/2017"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "accident",
+      "famille": "Personnel et paie",
+      "document": "Déclaration d'accident du travail",
+      "exemples": "déclaration à la CPAM, pièces jointes",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date de la déclaration",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. D4711-3 du code du travail, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "inspection",
+      "famille": "Personnel et paie",
+      "document": "Observations et mises en demeure de l'inspection du travail, vérifications et contrôles du CSE",
+      "exemples": "courriers de l'inspection, rapports de vérification",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date du document",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. D4711-3 du code du travail, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "duerp",
+      "famille": "Personnel et paie",
+      "document": "Document unique d'évaluation des risques professionnels (DUERP)",
+      "exemples": "toutes ses versions successives",
+      "duree": "40 ans",
+      "duree_ans": 40,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "élaboration de chaque version",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. R4121-4 du code du travail, cité par la fiche F35360 de Service Public Entreprendre : « conservé par l'employeur pendant une période de 40 ans à compter de son élaboration »",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35360",
+          "version": "fiche vérifiée le 22/07/2026 par l'administration, lue le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "commercial",
+      "famille": "Commercial et banque",
+      "document": "Contrats et correspondance commerciale",
+      "exemples": "papier ou électronique",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date du document",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. L110-4 du code de commerce",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027725867",
+          "version": "en vigueur depuis le 17/06/2013"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "bancaire",
+      "famille": "Commercial et banque",
+      "document": "Documents bancaires",
+      "exemples": "talons de chèque, relevés bancaires",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date du document",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. L110-4 du code de commerce",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027725867",
+          "version": "en vigueur depuis le 17/06/2013"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "electronique",
+      "famille": "Commercial et banque",
+      "document": "Contrat électronique avec un consommateur, à partir de 120 €",
+      "exemples": "conclu en ligne",
+      "duree": "10 ans",
+      "duree_ans": 10,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "livraison ou exécution de la prestation",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L213-1 du code de la consommation",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226994",
+          "version": "en vigueur depuis le 01/07/2016"
+        },
+        {
+          "article": "Art. D213-1 du code de la consommation",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032807208",
+          "version": "en vigueur depuis le 01/07/2016"
+        },
+        {
+          "article": "Art. D213-2 du code de la consommation",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032807210",
+          "version": "en vigueur depuis le 01/07/2016"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "garantie",
+      "famille": "Commercial et banque",
+      "document": "Garantie des biens ou services fournis au consommateur",
+      "exemples": "bons de garantie, factures de vente aux particuliers",
+      "duree": "2 ans",
+      "duree_ans": 2,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "fourniture du bien ou du service",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. L218-2 du code de la consommation, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "douane",
+      "famille": "Commercial et banque",
+      "document": "Déclaration en douane",
+      "exemples": "déclarations d'import et d'export, documents joints",
+      "duree": "3 ans",
+      "duree_ans": 3,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date de la déclaration",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Règlement (UE) n° 952/2013, code des douanes de l'Union, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://eur-lex.europa.eu/eli/reg/2013/952/oj",
+          "version": "fiche F10029 relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "pi",
+      "famille": "Commercial et banque",
+      "document": "Propriété intellectuelle : brevet, marque, dessin et modèle",
+      "exemples": "dépôts, certificats, renouvellements",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "fin de la protection",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. 2224 du code civil, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "avocat",
+      "famille": "Commercial et banque",
+      "document": "Dossier d'un avocat",
+      "exemples": "dossier du client, pièces confiées",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "fin du mandat",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. 2225 du code civil, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "statuts",
+      "famille": "Société, assurance, immobilier",
+      "document": "Statuts d'une société, d'un GIE ou d'une association",
+      "exemples": "et pièces modificatives",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "perte de la personnalité morale ou radiation du RCS",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. 2224 du code civil",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017112",
+          "version": "en vigueur depuis le 19/06/2008"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "assurance",
+      "famille": "Société, assurance, immobilier",
+      "document": "Police d'assurance",
+      "exemples": "contrat et avenants",
+      "duree": "2 ans",
+      "duree_ans": 2,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "résiliation du contrat",
+      "point_de_depart_fixe_par_le_texte": true,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. L114-1 du code des assurances",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044607740",
+          "version": "en vigueur depuis le 30/12/2021"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "Le texte prévoit d'autres délais : 5 ans pour la sécheresse, 10 ans pour certains contrats vie.",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "immobilier",
+      "famille": "Société, assurance, immobilier",
+      "document": "Contrat d'acquisition ou de cession immobilière",
+      "exemples": "biens immobiliers et fonciers",
+      "duree": "30 ans",
+      "duree_ans": 30,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date de l'acte",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Art. 2227 du code civil",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017108",
+          "version": "en vigueur depuis le 19/06/2008"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "Le même article rappelle que le droit de propriété est imprescriptible.",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "fusion",
+      "famille": "Société, assurance, immobilier",
+      "document": "Traité de fusion et actes liés au fonctionnement de la société",
+      "exemples": "y compris les documents de la société absorbée",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "date de l'acte",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Service Public Entreprendre, fiche F10029",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "registres-societe",
+      "famille": "Société, assurance, immobilier",
+      "document": "Registres de titres et des procès-verbaux d'assemblées et de conseils",
+      "exemples": "registre des titres nominatifs, registre des mouvements de titres, ordres de mouvement, registre des PV",
+      "duree": "5 ans",
+      "duree_ans": 5,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "fin de l'utilisation du registre",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Délai de prescription",
+      "textes": [
+        {
+          "article": "Service Public Entreprendre, fiche F10029",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "presence",
+      "famille": "Société, assurance, immobilier",
+      "document": "Feuilles de présence et pouvoirs des assemblées",
+      "exemples": "feuilles d'émargement, procurations",
+      "duree": "3 derniers exercices",
+      "duree_ans": 3,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "clôture de l'exercice",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L225-117 du code de commerce, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "rapports-gestion",
+      "famille": "Société, assurance, immobilier",
+      "document": "Rapports du gérant ou du conseil d'administration",
+      "exemples": "rapport de gestion présenté à l'assemblée",
+      "duree": "3 derniers exercices",
+      "duree_ans": 3,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "clôture de l'exercice",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L225-117 du code de commerce, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    },
+    {
+      "id": "rapports-cac",
+      "famille": "Société, assurance, immobilier",
+      "document": "Rapports des commissaires aux comptes",
+      "exemples": "rapports présentés à l'assemblée",
+      "duree": "3 derniers exercices",
+      "duree_ans": 3,
+      "duree_ans_si_delai_expire_au_plus_tard_le_2027_01_01": null,
+      "point_de_depart": "clôture de l'exercice",
+      "point_de_depart_fixe_par_le_texte": false,
+      "nature_du_delai": "Obligation de conservation",
+      "textes": [
+        {
+          "article": "Art. L225-117 du code de commerce, cité par la fiche F10029 de Service Public Entreprendre",
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+          "version": "fiche relue en ligne le 24/11/2026"
+        }
+      ],
+      "fiche_service_public": "https://entreprendre.service-public.fr/vosdroits/F10029",
+      "note": "",
+      "textes_relus_le": "2026-11-17"
+    }
+  ]
+}
