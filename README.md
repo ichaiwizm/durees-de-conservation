@@ -7,6 +7,9 @@ lien Légifrance**.
 
 - Page de référence, tableau lisible et mises à jour : https://decanta.fr/donnees/durees-de-conservation/
 - Calcul de l'échéance document par document : https://decanta.fr/outils/duree-de-conservation/
+- Politique de conservation de l'entreprise rédigée depuis ce référentiel (PDF ou Word) : https://decanta.fr/outils/politique-de-conservation/
+- Procès-verbal de destruction, qui refuse un lot dont la durée n'est pas échue : https://decanta.fr/outils/proces-verbal-de-destruction/
+- Fiche data.gouv.fr du jeu : https://www.data.gouv.fr/datasets/durees-de-conservation-des-documents-dentreprise-avec-leurs-textes
 - Textes relus le 17/11/2026 ; documents fiscaux : 6 ans, 10 ans pour ceux dont le délai expire après
   le 1er janvier 2027 (art. L102 B du livre des procédures fiscales) : https://decanta.fr/documents-fiscaux-10-ans-2027/
 
