@@ -8,6 +8,7 @@ lien Légifrance**.
 - Page de référence, tableau lisible et mises à jour : https://decanta.fr/donnees/durees-de-conservation/
 - Calcul de l'échéance document par document : https://decanta.fr/outils/duree-de-conservation/
 - Politique de conservation de l'entreprise rédigée depuis ce référentiel (PDF ou Word) : https://decanta.fr/outils/politique-de-conservation/
+- Modèle de politique de conservation en Markdown, à copier, généré depuis ce référentiel : [modele-politique-de-conservation.md](modele-politique-de-conservation.md)
 - Procès-verbal de destruction, qui refuse un lot dont la durée n'est pas échue : https://decanta.fr/outils/proces-verbal-de-destruction/
 - Fiche data.gouv.fr du jeu : https://www.data.gouv.fr/datasets/durees-de-conservation-des-documents-dentreprise-avec-leurs-textes
 - Textes relus le 17/11/2026 ; documents fiscaux : 6 ans, 10 ans pour ceux dont le délai expire après
@@ -19,6 +20,7 @@ lien Légifrance**.
 |---|---|
 | `durees-de-conservation.csv` | UTF-8, une ligne par document, champs entre guillemets |
 | `durees-de-conservation.json` | mêmes lignes, avec la licence et la date de relecture |
+| `modele-politique-de-conservation.md` | politique de conservation en 7 articles (champ, responsable, durées avec leurs textes, données personnelles, échéance, gel des destructions, tri annuel), à copier et remplir |
 
 Les mêmes fichiers sont servis à jour sur https://decanta.fr/donnees/durees-de-conservation.csv et
 https://decanta.fr/donnees/durees-de-conservation.json.
